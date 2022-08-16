@@ -9,6 +9,8 @@ environment:
 dependencies:
   collection: ^1.16.0
   crypto: ^3.0.2
+  cryptoplease_api:
+    path: cryptoplease_api
   dfunc: ^0.7.2
   freezed_annotation: ^2.0.1
   json_annotation: ^4.6.0
