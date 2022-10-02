@@ -73,7 +73,9 @@ class ODPBloc extends Bloc<_Event, _State> {
 
     await _repository.save(payment);
 
-    add(ODPEvent.process(payment.id));
+    if (status is ODPStatusTxCreated) {
+      add(ODPEvent.process(payment.id));
+    }
   }
 
   Future<void> _onProcess(ODPEventProcess event, _Emitter emit) async {
